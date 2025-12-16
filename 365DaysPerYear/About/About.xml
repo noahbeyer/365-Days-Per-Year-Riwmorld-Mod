@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>365 Days per Year</name>
+	<author>NoahBeyer</author>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<packageId>noahbeyer.365daysperyear</packageId>
+	<description>Replaces RimWorld's 4-quadrum (60-day) year with a real 12-month Gregorian calendar (365/366 days per year).
+
+Features:
+- Real month names (January through December) with correct month lengths and leap years
+- Pawn ages and dates shown using the Gregorian year
+- Fixed pawn generation so adults spawn with correct ages
+- Birthday display for each pawn showing month, day, and year
+- Quadrum system replaced by 12 months in UI readouts where applicable
+- Hemisphere-aware seasons (northern/southern hemisphere differences)
+- Seasonal temperature progression paced over 365/366 days; Fahrenheit and Celsius shown together
+- World tile climate graph of monthly average temperatures
+- Growing period readout scaled to a 365/366-day year (not 60)
+- Configurable scaling for aging, plant growth, animal yields, research, etc.
+
+The mod provides a familiar calendar while preserving RimWorld's gameplay balance.</description>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Royalty</li>
+		<li>Ludeon.RimWorld.Ideology</li>
+		<li>Ludeon.RimWorld.Biotech</li>
+		<li>Ludeon.RimWorld.Anomaly</li>
+		<li>brrainz.harmony</li>
+	</loadAfter>
+</ModMetaData>

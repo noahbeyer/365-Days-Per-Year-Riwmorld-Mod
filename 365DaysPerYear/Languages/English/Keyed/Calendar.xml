@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Month names -->
+  <Month_January>January</Month_January>
+  <Month_February>February</Month_February>
+  <Month_March>March</Month_March>
+  <Month_April>April</Month_April>
+  <Month_May>May</Month_May>
+  <Month_June>June</Month_June>
+  <Month_July>July</Month_July>
+  <Month_August>August</Month_August>
+  <Month_September>September</Month_September>
+  <Month_October>October</Month_October>
+  <Month_November>November</Month_November>
+  <Month_December>December</Month_December>
+
+  <!-- Season names -->
+  <Season_Spring>Spring</Season_Spring>
+  <Season_Summer>Summer</Season_Summer>
+  <Season_Fall>Fall</Season_Fall>
+  <Season_Winter>Winter</Season_Winter>
+
+  <!-- Calendar system descriptions -->
+  <Calendar_DaysPerMonth>30 days per month</Calendar_DaysPerMonth>
+  <Calendar_MonthsPerYear>12 months per year</Calendar_MonthsPerYear>
+  <Calendar_DaysPerYear>365/366 days per year</Calendar_DaysPerYear>
+
+  <!-- Date format strings -->
+  <DateFormat_MonthDay>{0} {1}</DateFormat_MonthDay>
+  <DateFormat_Full>{0} {1}, {2}</DateFormat_Full>
+
+  <!-- Settings UI -->
+  <Settings_AgeModeLabel>Age/Birthdays mode:</Settings_AgeModeLabel>
+  <Settings_AgeMode_Gregorian>Gregorian years (365.2425 avg)</Settings_AgeMode_Gregorian>
+  <Settings_AgeMode_ActiveCalendar>Active calendar year length (variable by year)</Settings_AgeMode_ActiveCalendar>
+  <Settings_AgeMode_Vanilla60>Vanilla 60-day years (independent of calendar)</Settings_AgeMode_Vanilla60>
+  <Settings_AgeMode_CustomFixedDays>Fixed days per year (enter value)</Settings_AgeMode_CustomFixedDays>
+  <Settings_AgeMode_CustomFixedDays_Input>Days per year for aging:</Settings_AgeMode_CustomFixedDays_Input>
+
+  <Settings_Presets>Presets</Settings_Presets>
+  <Settings_Preset_ApplyGregorian>Apply Earth (Gregorian)</Settings_Preset_ApplyGregorian>
+  <Settings_Preset_Apply13x28>Apply 13×28</Settings_Preset_Apply13x28>
+  <Settings_Preset_Apply10x36>Apply 10×36</Settings_Preset_Apply10x36>
+  <Settings_Preset_ApplyVanilla>Apply Vanilla</Settings_Preset_ApplyVanilla>
+  <Settings_Preset_Export>Export preset (last.json)</Settings_Preset_Export>
+  <Settings_Preset_Import>Import preset (last.json)</Settings_Preset_Import>
+  <Settings_Preset_Exported>365 Days: Preset exported to last.json</Settings_Preset_Exported>
+  <Settings_Preset_NoFile>365 Days: No last.json found</Settings_Preset_NoFile>
+  <Settings_Preset_Imported>365 Days: Preset imported</Settings_Preset_Imported>
+  <Settings_Preset_ExportFailed>365 Days: Export preset failed</Settings_Preset_ExportFailed>
+  <Settings_Preset_ImportFailed>365 Days: Import preset failed</Settings_Preset_ImportFailed>
+
+  <Settings_DateFormat_Label>Date format (tokens: {Month},{Mon},{Day},{Year})</Settings_DateFormat_Label>
+
+  <Settings_Research_Enable>Enable Research Scaling</Settings_Research_Enable>
+  <Settings_Research_Enable_Tip>Slows research speed to match the extended year length for balanced progression. Disable this if you want vanilla research speed.</Settings_Research_Enable_Tip>
+  <Settings_Research_Factor>Research Speed Factor: {0}x slower research</Settings_Research_Factor>
+
+  <Settings_Plants_Enable>Enable Plant Scaling</Settings_Plants_Enable>
+  <Settings_Plants_Enable_Tip>Directly modifies plant definitions to scale growth time, lifespan, and yield for the extended calendar. Works with all vanilla and modded plants. Disable for vanilla plant behavior.</Settings_Plants_Enable_Tip>
+  <Settings_Plants_NonTreeHeader>Non-tree Plants:</Settings_Plants_NonTreeHeader>
+  <Settings_Plants_Growth>Growth Time: {0}x longer to grow</Settings_Plants_Growth>
+  <Settings_Plants_Lifespan>Plant Lifespan: {0}x longer before dying</Settings_Plants_Lifespan>
+  <Settings_Plants_Yield>Harvest Yield: {0}x more harvest</Settings_Plants_Yield>
+
+  <Settings_Trees_Header>Trees:</Settings_Trees_Header>
+  <Settings_Trees_Growth>Growth Time: {0}x longer to grow</Settings_Trees_Growth>
+  <Settings_Trees_Yield>Yield: {0}x more wood</Settings_Trees_Yield>
+
+  <Settings_Animals_Enable>Enable Animal Yield Scaling</Settings_Animals_Enable>
+  <Settings_Animals_Enable_Tip>Scales animal meat, milk, and wool yields to compensate for longer breeding cycles. Eggs remain at normal rates. Disable for vanilla yields.</Settings_Animals_Enable_Tip>
+  <Settings_Animals_Factor>Animal Yield Factor: {0}x more meat/milk/wool</Settings_Animals_Factor>
+
+  <Settings_FoodRot_Enable>Enable Food Rotting Scaling</Settings_FoodRot_Enable>
+  <Settings_FoodRot_Enable_Tip>Scales spoilage times for edible foods (meals, raw food, meat). Higher = slower spoilage.</Settings_FoodRot_Enable_Tip>
+  <Settings_FoodRot_Factor>Food Rotting Time: {0}x (Higher = slower)</Settings_FoodRot_Factor>
+
+  <Settings_Gestation_Enable>Enable Gestation Scaling</Settings_Gestation_Enable>
+  <Settings_Gestation_Enable_Tip>Scales animal gestation period (pregnancy length) for balance. Disable for vanilla values.</Settings_Gestation_Enable_Tip>
+  <Settings_Gestation_Factor>Gestation Period: {0}x longer</Settings_Gestation_Factor>
+
+  <!-- Dev tools -->
+  <DevTools_SetAgeFor>Set age for: {0}</DevTools_SetAgeFor>
+  <DevTools_BioAgeLabel>Biological age (years)</DevTools_BioAgeLabel>
+  <DevTools_ChronoAgeLabel>Chronological age (years)</DevTools_ChronoAgeLabel>
+  <DevTools_UpdatedAges>Updated ages for {0}: Bio {1}y, Chrono {2}y.</DevTools_UpdatedAges>
+  <DevTools_ApplyFailed>Failed to apply age changes.</DevTools_ApplyFailed>
+
+
+  <!-- Calendar tab -->
+  <Settings_CalendarMode_Label>Calendar Mode:</Settings_CalendarMode_Label>
+  <Settings_CalendarMode_GregorianEarth>Gregorian Earth (365/366 days, 12 months)</Settings_CalendarMode_GregorianEarth>
+  <Settings_CalendarMode_Vanilla>Vanilla (60-day year, quadrums)</Settings_CalendarMode_Vanilla>
+  <Settings_CalendarMode_Custom>Custom (your months and lengths)</Settings_CalendarMode_Custom>
+  <Settings_RestartNotice>Restart required: After changing calendar mode or custom calendar settings, restart the game (or return to main menu and reload) to apply them across all systems.</Settings_RestartNotice>
+
+  <Settings_Custom_MonthsPerYear>Months per year: {0}</Settings_Custom_MonthsPerYear>
+
+  <!-- Leap rules -->
+  <Settings_LeapRule_Label>Leap Rule:</Settings_LeapRule_Label>
+  <Settings_LeapRule_None>None (fixed year length)</Settings_LeapRule_None>
+  <Settings_LeapRule_Gregorian>Gregorian (Earth-like)</Settings_LeapRule_Gregorian>
+  <Settings_LeapRule_Periodic>Periodic (every N years add D days)</Settings_LeapRule_Periodic>
+  <Settings_LeapRule_Interval>Leap interval (years): {0}</Settings_LeapRule_Interval>
+  <Settings_LeapRule_ExtraDays>Extra days on leap year: {0}</Settings_LeapRule_ExtraDays>
+  <Settings_LeapRule_TargetMonthIndex>Leap target month index (0-based): {0}</Settings_LeapRule_TargetMonthIndex>
+
+  <!-- Seasons -->
+  <Settings_Seasons_Enable>Enable custom seasons</Settings_Seasons_Enable>
+  <Settings_Seasons_Count>Number of seasons: {0}</Settings_Seasons_Count>
+  <Settings_Seasons_EnumButton>Enum: {0}</Settings_Seasons_EnumButton>
+  <Settings_Seasons_FlipSouthern>Flip seasons for southern hemisphere</Settings_Seasons_FlipSouthern>
+  <Settings_Enum_Auto>Auto</Settings_Enum_Auto>
+
+  <!-- Temperature tuning -->
+  <Settings_Temp_AnchorDay>Seasonal temperature anchor day (DOY 0-based): {0}</Settings_Temp_AnchorDay>
+  <Settings_Temp_Amplitude>Seasonal amplitude multiplier: {0}</Settings_Temp_Amplitude>
+  <Settings_Temp_PerSeasonOverrides>Per-season amplitude overrides</Settings_Temp_PerSeasonOverrides>
+  <Settings_Temp_SeasonAmplitude>{0} amplitude: {1}x</Settings_Temp_SeasonAmplitude>
+
+</LanguageData>
